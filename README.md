@@ -1,4 +1,4 @@
-# Eagle Ding
+# Pengyi (Eagle) Ding
 
 Honours Math @ Waterloo · building tools that fix attention before it breaks
 
